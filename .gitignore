@@ -1,0 +1,16 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+
+# Installed packages and generated output
+node_modules/
+dist/
+build/
+coverage/
+*.zip
+
+# Logs and local machine files
+*.log
+.DS_Store
+Thumbs.db
